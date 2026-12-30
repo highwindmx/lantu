@@ -1,0 +1,15 @@
+NVIDIA VFG 为可选组件。只有选择“同意并启用”后才会下载。
+请先阅读以下 NVIDIA 条款。无法接受时可取消下载，普通播放不受影响。
+
+NVIDIA 软件许可
+https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/
+
+NVIDIA AI 产品专用条款
+https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/
+
+NVIDIA 开放模型许可
+https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/
+
+组件来源为 NVIDIA 官方分发的 nvidia-vfx 0.2.1.0 Windows x64 组件包。
+https://pypi.nvidia.com/nvidia-vfx/
+下载后可在播放器目录下 Components\VFG-1.3.1 中查看随组件附带的协议和第三方声明。

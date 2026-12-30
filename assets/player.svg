@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs>
+ <linearGradient id="carbon" x2=".36" y2="1">
+  <stop stop-color="#384a48"/><stop offset=".46" stop-color="#142322"/><stop offset="1" stop-color="#071111"/>
+ </linearGradient>
+ <linearGradient id="edge" x2=".3" y2="1"><stop stop-color="#93afa8"/><stop offset=".5" stop-color="#455551"/><stop offset="1" stop-color="#213935"/></linearGradient>
+ <linearGradient id="silk" x1=".2" y1="0" x2=".65" y2="1">
+  <stop stop-color="#d5fff3"/><stop offset=".31" stop-color="#7effcd"/><stop offset=".75" stop-color="#13df9b"/><stop offset="1" stop-color="#14b997"/>
+ </linearGradient>
+ <linearGradient id="fold" x1="0" y1=".3" x2=".93" y2=".8">
+  <stop stop-color="#009795"/><stop offset=".55" stop-color="#00d6b1"/><stop offset="1" stop-color="#76ffdf"/>
+ </linearGradient>
+ <linearGradient id="leaf" x1=".2" y1="1" x2=".35" y2=".05">
+  <stop stop-color="#38ffe1"/><stop offset=".51" stop-color="#00b898"/><stop offset="1" stop-color="#006454"/>
+ </linearGradient>
+</defs>
+<rect x="5" y="5" width="118" height="118" rx="32" fill="url(#carbon)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M33 88V39Q33 16 54 27L100 53Q114 61 103 73Q100 76 94 77L74 65 54 54V87Q46 100 33 88" fill="url(#silk)"/>
+<path d="M54 54L33 42V39Q33 16 54 27L100 53Q113 61 104 72Q105 62 91 62L74 66Z" fill="url(#silk)"/>
+<path d="M33 39Q33 34 36 32Q32 41 54 51V83L33 95Z" fill="url(#leaf)"/>
+<path d="M33 87V80Q37 87 51 79L82 61Q99 51 105 60Q111 70 99 77L55 102Q33 114 33 92Z" fill="url(#fold)"/>
+<path d="M33 80Q37 87 51 79L82 61Q99 51 105 60Q96 54 83 63L51 81Q36 89 33 80Z" fill="#d3fff5" opacity=".75"/>
+</svg>

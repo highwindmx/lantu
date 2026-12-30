@@ -1,0 +1,43 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows-x64:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        shell: pwsh
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+
+      - name: Build portable package
+        shell: pwsh
+        run: ./tools/build.ps1
+
+      - name: Zip
+        shell: pwsh
+        run: |
+          $name = "lantu-${{ github.ref_name }}-windows-x64"
+          if ("${{ github.ref_name }}" -eq "") { $name = "lantu-dev-windows-x64" }
+          Compress-Archive -Path target/portable/* -DestinationPath "$name.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lantu-windows-x64
+          path: lantu-*-windows-x64.zip
+
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: lantu-*-windows-x64.zip
+          generate_release_notes: true

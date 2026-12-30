@@ -1,0 +1,13 @@
+[package]
+name="GlassThumb"
+version="0.1.0"
+edition="2024"
+[lib]
+crate-type=["cdylib"]
+[dependencies]
+anyhow="1"
+windows={version="0.62.2",features=["Win32_System_Com","Win32_UI_Shell_PropertiesSystem","Win32_Graphics_Gdi"]}
+windows-core="0.62.2"
+windows-sys={version="0.61",features=["Win32_System_LibraryLoader"]}
+[profile.release]
+strip=true

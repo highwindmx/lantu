@@ -1,0 +1,7 @@
+/target
+/runtime
+/dist
+/target/installer-*
+/screenshots
+/.screenshots
+*.log
