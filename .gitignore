@@ -1,4 +1,5 @@
 /target
+/thumb/target
 /runtime
 /dist
 /target/installer-*

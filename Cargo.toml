@@ -9,7 +9,7 @@ path="src/main.rs"
 
 [workspace]
 members=["crates/codec"]
-exclude=["vendor/avif-decode"]
+exclude=["vendor/avif-decode","thumb"]
 resolver="3"
 
 [dependencies]
